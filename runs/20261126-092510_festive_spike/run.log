@@ -1,0 +1,8 @@
+09:25:10 INFO  Run 20261126-092510_festive_spike: 600 SKUs, 50 candidate boxes, k=6
+09:25:10 INFO  Input checks passed
+09:25:10 INFO  Diagnosis passed: every SKU fits at least one box
+09:25:10 INFO  Solving (time limit 120s)
+09:25:35 INFO  Solver: optimal in 23.1s
+09:25:35 WARNING WARN box_mix_shift: Box mix moved 92% from the reference run (limit 15%)
+09:25:35 WARNING WARN cost_per_order_shift: Cost per order 388.7 vs 250.4 in the reference run (+55%)
+09:25:35 INFO  Outcome: PUBLISHED_WITH_WARNINGS. Report: runs/20261126-092510_festive_spike/report.md

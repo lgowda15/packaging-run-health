@@ -1,0 +1,66 @@
+{
+  "run_id": "20261126-092510_festive_spike",
+  "scenario": "festive_spike",
+  "notes": "Demand for kitchen, electronics and home decor x5 (festive season).",
+  "k": 6,
+  "time_limit_s": 120,
+  "n_skus": 600,
+  "n_boxes": 50,
+  "stopped_at": null,
+  "status": "optimal",
+  "objective_inr": 833575360.5420004,
+  "lp_bound_inr": 825561452.6550012,
+  "gap": 0.00961389727473292,
+  "runtime_s": 23.079953536999938,
+  "cost_per_order": 388.701653589255,
+  "boxes_stocked": [
+    "B29",
+    "B34",
+    "B36",
+    "B39",
+    "B42",
+    "B48"
+  ],
+  "box_mix": {
+    "B29": 0.332169,
+    "B34": 0.277509,
+    "B36": 0.141464,
+    "B39": 0.156805,
+    "B42": 0.065068,
+    "B48": 0.026985
+  },
+  "input_profile": {
+    "median_longest_cm": 27.55,
+    "median_middle_cm": 20.6,
+    "median_shortest_cm": 5.5,
+    "median_weight_kg": 0.655
+  },
+  "findings": [
+    {
+      "stage": "drift",
+      "check": "box_mix_shift",
+      "severity": "WARN",
+      "message": "Box mix moved 92% from the reference run (limit 15%)",
+      "action": "Check whether demand really changed (season, promotion). If yes, publish with this note and tell procurement which boxes to stock up on. If not, look for a demand-feed error before publishing.",
+      "evidence": [
+        "B29: 0.0% -> 33.2%",
+        "B34: 0.0% -> 27.8%",
+        "B39: 0.0% -> 15.7%",
+        "B36: 0.0% -> 14.1%",
+        "B38: 13.9% -> 0.0%",
+        "B33: 16.5% -> 0.0%",
+        "B27: 20.7% -> 0.0%",
+        "B18: 40.1% -> 0.0%"
+      ]
+    },
+    {
+      "stage": "drift",
+      "check": "cost_per_order_shift",
+      "severity": "WARN",
+      "message": "Cost per order 388.7 vs 250.4 in the reference run (+55%)",
+      "action": "Same as box_mix_shift: confirm the demand change is real.",
+      "evidence": []
+    }
+  ],
+  "outcome": "PUBLISHED_WITH_WARNINGS"
+}

@@ -1,0 +1,7 @@
+run_id,scenario,outcome,stopped_at,k,time_limit_s,status,objective_inr,gap,runtime_s,boxes_stocked,errors,warnings
+20261126-092500_baseline,baseline,PUBLISHED,,6,120,optimal,209153301,0.00297,8.65,B18 B27 B33 B38 B42 B48,,
+20261126-092510_missing_values,missing_values,STOPPED,input,6,120,,,,,,nulls,
+20261126-092510_mm_not_cm,mm_not_cm,STOPPED,input,6,120,,,,,,implausible_dims; unit_jump,
+20261126-092510_oversized_sku,oversized_sku,STOPPED,diagnosis,6,120,,,,,,sku_fits_no_box,
+20261126-092510_festive_spike,festive_spike,PUBLISHED_WITH_WARNINGS,,6,120,optimal,833575361,0.00961,23.08,B29 B34 B36 B39 B42 B48,,box_mix_shift; cost_per_order_shift
+20261126-092535_one_second_limit,one_second_limit,HELD,,6,1,feasible_not_proven_optimal,316713434,0.34157,1.39,B18 B27 B42 B48,optimality_gap,box_mix_shift; cost_per_order_shift

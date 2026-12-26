@@ -1,0 +1,26 @@
+{
+  "run_id": "20261126-092500_baseline",
+  "input_profile": {
+    "median_longest_cm": 27.55,
+    "median_middle_cm": 20.6,
+    "median_shortest_cm": 5.5,
+    "median_weight_kg": 0.655
+  },
+  "box_mix": {
+    "B18": 0.400583,
+    "B27": 0.207453,
+    "B33": 0.164649,
+    "B38": 0.139407,
+    "B42": 0.071813,
+    "B48": 0.016095
+  },
+  "cost_per_order": 250.37744665003495,
+  "boxes_stocked": [
+    "B18",
+    "B27",
+    "B33",
+    "B38",
+    "B42",
+    "B48"
+  ]
+}

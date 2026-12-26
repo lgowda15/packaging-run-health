@@ -1,0 +1,36 @@
+{
+  "run_id": "20261126-092510_missing_values",
+  "scenario": "missing_values",
+  "notes": "Blanked weight on 3 SKUs and length on 2, as a partial feed would.",
+  "k": 6,
+  "time_limit_s": 120,
+  "n_skus": 600,
+  "n_boxes": 50,
+  "stopped_at": "input",
+  "status": null,
+  "objective_inr": null,
+  "lp_bound_inr": null,
+  "gap": null,
+  "runtime_s": null,
+  "cost_per_order": null,
+  "boxes_stocked": [],
+  "box_mix": {},
+  "input_profile": null,
+  "findings": [
+    {
+      "stage": "input",
+      "check": "nulls",
+      "severity": "ERROR",
+      "message": "skus: 5 rows have missing values",
+      "action": "Send the listed rows back to whoever owns the feed and rerun once fixed. Data problem, not a model problem: no scientist needed.",
+      "evidence": [
+        "SKU-0012: missing weight_kg",
+        "SKU-0046: missing length_cm",
+        "SKU-0088: missing weight_kg",
+        "SKU-0303: missing weight_kg",
+        "SKU-0411: missing length_cm"
+      ]
+    }
+  ],
+  "outcome": "STOPPED"
+}

@@ -1,0 +1,4 @@
+09:25:10 INFO  Run 20261126-092510_oversized_sku: 601 SKUs, 50 candidate boxes, k=6
+09:25:10 INFO  Input checks passed
+09:25:10 ERROR Diagnosis: this run can't solve. 1 SKU(s) fit none of the 50 candidate boxes
+09:25:10 INFO  Outcome: STOPPED. Report: runs/20261126-092510_oversized_sku/report.md

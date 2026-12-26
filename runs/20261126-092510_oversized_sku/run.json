@@ -1,0 +1,37 @@
+{
+  "run_id": "20261126-092510_oversized_sku",
+  "scenario": "oversized_sku",
+  "notes": "Added a 128 cm floor lamp. The data is valid; no candidate box is long enough.",
+  "k": 6,
+  "time_limit_s": 120,
+  "n_skus": 601,
+  "n_boxes": 50,
+  "stopped_at": "diagnosis",
+  "status": null,
+  "objective_inr": null,
+  "lp_bound_inr": null,
+  "gap": null,
+  "runtime_s": null,
+  "cost_per_order": null,
+  "boxes_stocked": [],
+  "box_mix": {},
+  "input_profile": {
+    "median_longest_cm": 27.6,
+    "median_middle_cm": 20.6,
+    "median_shortest_cm": 5.5,
+    "median_weight_kg": 0.66
+  },
+  "findings": [
+    {
+      "stage": "diagnosis",
+      "check": "sku_fits_no_box",
+      "severity": "ERROR",
+      "message": "1 SKU(s) fit none of the 50 candidate boxes",
+      "action": "Check the SKU's dimensions with the catalogue team first. If they're right, it needs a box the catalogue doesn't have, or to ship outside this model (oversize courier): that's a scoping question for a scientist.",
+      "evidence": [
+        "SKU-0601 (home_decor) needs 130 x 32 x 30 cm with clearance. Closest box B49 is 87 x 70 x 30 cm: 43 cm short on the longest side"
+      ]
+    }
+  ],
+  "outcome": "STOPPED"
+}

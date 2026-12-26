@@ -1,0 +1,3 @@
+09:25:10 INFO  Run 20261126-092510_mm_not_cm: 600 SKUs, 50 candidate boxes, k=6
+09:25:10 ERROR Input checks failed: implausible_dims, unit_jump
+09:25:10 INFO  Outcome: STOPPED. Report: runs/20261126-092510_mm_not_cm/report.md

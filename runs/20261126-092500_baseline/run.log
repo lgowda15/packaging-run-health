@@ -1,0 +1,6 @@
+09:25:00 INFO  Run 20261126-092500_baseline: 600 SKUs, 50 candidate boxes, k=6
+09:25:00 INFO  Input checks passed
+09:25:00 INFO  Diagnosis passed: every SKU fits at least one box
+09:25:00 INFO  Solving (time limit 120s)
+09:25:10 INFO  Solver: optimal in 8.6s
+09:25:10 INFO  Outcome: PUBLISHED. Report: runs/20261126-092500_baseline/report.md

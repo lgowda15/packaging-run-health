@@ -1,0 +1,9 @@
+09:25:35 INFO  Run 20261126-092535_one_second_limit: 600 SKUs, 50 candidate boxes, k=6
+09:25:35 INFO  Input checks passed
+09:25:35 INFO  Diagnosis passed: every SKU fits at least one box
+09:25:35 INFO  Solving (time limit 1s)
+09:25:37 INFO  Solver: feasible_not_proven_optimal in 1.4s
+09:25:37 WARNING ERROR optimality_gap: Solver stopped early after 1.4s; gap to the LP bound is 34.2% (limit 1%). Holding the report
+09:25:37 WARNING WARN box_mix_shift: Box mix moved 30% from the reference run (limit 15%)
+09:25:37 WARNING WARN cost_per_order_shift: Cost per order 379.1 vs 250.4 in the reference run (+51%)
+09:25:37 INFO  Outcome: HELD. Report: runs/20261126-092535_one_second_limit/report.md
